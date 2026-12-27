@@ -1,13 +1,100 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8">
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>节点状态</title>
-<style>body{font-family:system-ui,sans-serif;background:#f4f5f7;color:#222;margin:0;padding:24px}main{max-width:560px;margin:auto}h1{font-size:22px}.card{background:#fff;border-radius:12px;padding:16px;margin:12px 0;display:flex;justify-content:space-between;align-items:center}.ok{color:#137333;font-weight:600}.warn{color:#b06000;font-weight:600}.down{color:#a50e0e;font-weight:600}small{color:#666}</style>
-</head><body><main>
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--text:#1f2328;--muted:#6b7280;--border:#e5e7eb;--ok:#137333;--ok-bg:#e6f4ea;--warn:#b06000;--warn-bg:#fef3d9;--down:#a50e0e;--down-bg:#fdecea}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);margin:0;padding:24px 16px 40px;line-height:1.5}
+main{max-width:640px;margin:0 auto}
+header{margin:0 0 20px}
+h1{font-size:24px;margin:0 0 4px;letter-spacing:.02em}
+.subtitle{margin:0;color:var(--muted);font-size:14px}
+h2{font-size:14px;font-weight:600;color:var(--muted);margin:24px 0 10px;letter-spacing:.02em}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.info{min-width:0}
+.name{font-size:15px;font-weight:600;word-break:break-word}
+.note{font-size:13px;color:var(--muted);margin-top:2px;word-break:break-word}
+.status{flex:none;display:inline-flex;align-items:center;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.ok{color:var(--ok);background:var(--ok-bg)}
+.warn{color:var(--warn);background:var(--warn-bg)}
+.down{color:var(--down);background:var(--down-bg)}
+footer{margin-top:24px;color:var(--muted);font-size:12.5px}
+@media (max-width:420px){
+  .card{flex-direction:column;align-items:flex-start;gap:8px}
+  .status{white-space:normal}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
 <h1>节点状态</h1>
-<div class="card"><span>CFnew 线（主力）</span><span class="ok">● 正常</span></div>
-<div class="card"><span>Kmer 中转家宽</span><span class="warn">● 试测中</span></div>
-<div class="card"><span>Enzonic 欧洲区</span><span class="down">● 已停</span></div>
-<div class="card"><span>Enzonic 美国区</span><span class="down">● 已停</span></div>
-<p><small>更新时间：2026-12-20 11:43 CST（手动更新，非实时探测）</small></p>
-</main></body></html>
+<p class="subtitle">Altare hatch (US1) · 10 条出口概览</p>
+</header>
+
+<h2>主力 · Altare hatch（美国达拉斯，443 Cloudflare 代理）</h2>
+<div class="card">
+  <div class="info">
+    <div class="name">US1-E1~E6（直连 0-RTT）</div>
+    <div class="note">实测下载 14.6 Mbps / 延迟 315 ms</div>
+  </div>
+  <span class="status ok">● 正常</span>
+</div>
+<div class="card">
+  <div class="info">
+    <div class="name">US1-WARP（Cloudflare WARP）</div>
+    <div class="note">美国出口 · 纯净度对比线</div>
+  </div>
+  <span class="status ok">● 正常</span>
+</div>
+<div class="card">
+  <div class="info">
+    <div class="name">US1-KR1~KR4（韩国住宅 ×4）</div>
+    <div class="note">每 120s 探测 204，断流自动换新</div>
+  </div>
+  <span class="status ok">● 自动保活</span>
+</div>
+<div class="card">
+  <div class="info">
+    <div class="name">US1-JP1 / JP2 / JP4（日本住宅 ×3）</div>
+    <div class="note">与韩国线同组 · 实测下载 10.5 Mbps</div>
+  </div>
+  <span class="status ok">● 自动保活</span>
+</div>
+<div class="card">
+  <div class="info">
+    <div class="name">US1-UR（URnetwork 动态池）</div>
+    <div class="note">30 GiB/天 · 免费宽限期至 2027-01-26</div>
+  </div>
+  <span class="status warn">● 已上线</span>
+</div>
+
+<h2>其他历史记录（截至 2026-12-26，非本页主力）</h2>
+<div class="card">
+  <div class="info">
+    <div class="name">CFnew</div>
+  </div>
+  <span class="status ok">● 正常（旧记录）</span>
+</div>
+<div class="card">
+  <div class="info">
+    <div class="name">KmerHosting（法兰克福 VPS）</div>
+  </div>
+  <span class="status ok">● 旧记录</span>
+</div>
+<div class="card">
+  <div class="info">
+    <div class="name">Enzonic 欧洲区 / 美国区</div>
+  </div>
+  <span class="status down">● 已停</span>
+</div>
+
+<footer>更新时间：2026-12-28 CST（手动同步，非实时探测；敏感路径与凭据已隐藏）</footer>
+</main>
+</body>
+</html>
