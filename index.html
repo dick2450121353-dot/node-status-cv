@@ -120,7 +120,8 @@ footer a:hover{border-bottom-color:currentColor}
       <span class="pill">31 个实测可用</span>
       <span class="pill">12 条避坑</span>
       <span class="pill">2 个情报源</span>
-      <span>最后更新：2026-12-30 18:50 CST</span>
+      <span class="pill">1 个开源工具</span>
+      <span>最后更新：2026-12-30 21:17 CST</span>
     </p>
   </div>
 </header>
@@ -128,10 +129,11 @@ footer a:hover{border-bottom-color:currentColor}
 <nav class="nav" aria-label="筛选与搜索">
   <div class="nav-in">
     <div class="tabs" role="tablist" aria-label="内容分类">
-      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">45</span></button>
+      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">46</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="free">可用资源<span class="n">31</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="pit">避坑榜<span class="n">12</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="intel">情报源<span class="n">2</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="tools">开源工具<span class="n">1</span></button>
     </div>
     <div class="nav-right">
       <label class="search">
@@ -143,7 +145,7 @@ footer a:hover{border-bottom-color:currentColor}
   </div>
 </nav>
 
-<div class="statusbar" id="statusbar">共收录 45 条 · 当前显示 45 条</div>
+<div class="statusbar" id="statusbar">共收录 46 条 · 当前显示 46 条</div>
 
 <main>
 
@@ -814,7 +816,36 @@ footer a:hover{border-bottom-color:currentColor}
 
       </div>
 
-      <p class="note">说明：以上信息核验于 2026-12-30 18:50 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
+      <p class="note">说明：以上信息核验于 2026-12-30 21:17 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
+    </div>
+  </section>
+
+  <!-- ================= 04 开源工具 ================= -->
+  <section class="section" id="tools" data-cat="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="sec-num">04</span>好工具 · 开源技能</h2>
+        <p class="lead">实测核验过的开源工具与技能，免费开源、可自部署。</p>
+      </div>
+
+      <div class="grid">
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>Obscura</h3>
+              <p class="sub">面向 AI Agent 的开源无头浏览器 · Rust + V8</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">开源（<strong>Apache-2.0</strong>）轻量无头浏览器：Rust 引擎 + V8 执行 JS，不装 Chromium 即可截图 / 导出 PDF；内置 Chrome DevTools Protocol 端点，可直接接 <strong>Playwright / Puppeteer</strong>，并自带 <strong>MCP</strong> 服务器供 AI Agent 调用。GitHub <strong>46,677 Star</strong> / 3,824 Fork，最新版本 <strong>v0.3.0</strong>（2026-12-27）。备注：只推荐普通版或 <code>no-render</code> 轻量版，<strong>不推荐 stealth 反检测变体</strong>。</p>
+          <div class="card-foot">
+            <span class="host">github.com/h4ckf0r0day/obscura</span>
+            <a class="link" href="https://github.com/h4ckf0r0day/obscura" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+      </div>
     </div>
   </section>
 
@@ -824,7 +855,7 @@ footer a:hover{border-bottom-color:currentColor}
 
 <footer>
   <div class="wrap">
-    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 18:50 CST</p>
+    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 21:17 CST</p>
     <p>只收录公开免费资源资讯，不卖课、不接广、不放任何私密信息。姊妹站：<a href="http://ryan2027.loc.cc/" target="_blank" rel="noopener">AI Agent 速查页</a></p>
   </div>
 </footer>
