@@ -120,8 +120,8 @@ footer a:hover{border-bottom-color:currentColor}
       <span class="pill">31 个实测可用</span>
       <span class="pill">12 条避坑</span>
       <span class="pill">2 个情报源</span>
-      <span class="pill">5 个开源工具</span>
-      <span>最后更新：2026-12-30 21:55 CST</span>
+      <span class="pill">10 个开源工具</span>
+      <span>最后更新：2026-12-30 22:10 CST</span>
     </p>
   </div>
 </header>
@@ -129,11 +129,11 @@ footer a:hover{border-bottom-color:currentColor}
 <nav class="nav" aria-label="筛选与搜索">
   <div class="nav-in">
     <div class="tabs" role="tablist" aria-label="内容分类">
-      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">50</span></button>
+      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">55</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="free">可用资源<span class="n">31</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="pit">避坑榜<span class="n">12</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="intel">情报源<span class="n">2</span></button>
-      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="tools">开源工具<span class="n">5</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="tools">开源工具<span class="n">10</span></button>
     </div>
     <div class="nav-right">
       <label class="search">
@@ -145,7 +145,7 @@ footer a:hover{border-bottom-color:currentColor}
   </div>
 </nav>
 
-<div class="statusbar" id="statusbar">共收录 50 条 · 当前显示 50 条</div>
+<div class="statusbar" id="statusbar">共收录 55 条 · 当前显示 55 条</div>
 
 <main>
 
@@ -816,7 +816,7 @@ footer a:hover{border-bottom-color:currentColor}
 
       </div>
 
-      <p class="note">说明：以上信息核验于 2026-12-30 21:40 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
+      <p class="note">说明：以上信息核验于 2026-12-30 22:10 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
     </div>
   </section>
 
@@ -905,6 +905,81 @@ footer a:hover{border-bottom-color:currentColor}
           </div>
         </article>
 
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>Grok University</h3>
+              <p class="sub">官方免费 AI Agent 学习站 · 22 门课程 / 文章 / 回放 · 3 条路径</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">SpaceXSI 团队的官方免费学习站（<code>learn.grok.com</code>，2026-12-30 实测 HTTP 200）：<strong>3 条学习路径</strong> —— <strong>AI Fluency</strong>（AI Foundations 等）、<strong>Grok Bot</strong>（Introduction to Grok Bot / Grok Bot for Marketing / Grok Bot Best Practices 等）、<strong>Grok Build</strong>（Getting Started With Grok Build / Directing Agents / Model Selection and Token Efficiency 等）。sitemap 实测 <strong>18 门课程页 + 4 篇独立文章 = 22 条内容，全部 HTTP 200</strong>，文章免登录直接读。最实用的一篇是 <strong>Grok Bot Best Practices</strong>（20 条实操建议：任务四件套 Outcome / Sources / Constraints / Deliverable；同一个错误纠正两次就写成规则；routine 静默优先、先看 3 次运行；不可逆动作先审批；先跑通再存 skill 才定时）。</p>
+          <div class="card-foot">
+            <span class="host">learn.grok.com</span>
+            <a class="link" href="https://learn.grok.com/" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>markitdown</h3>
+              <p class="sub">微软官方文档转 Markdown 工具（CLI + MCP）· MIT · ★205,519</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">微软开源的轻量 Python 工具（<strong>MIT</strong>，GitHub <strong>★205,519</strong> / 15,859 Fork，2026-12-30 GitHub API 实查）：把 <strong>PDF / Word / Excel / PowerPoint / HTML / CSV / JSON / XML / ZIP / EPub / YouTube 链接</strong>等一键转成保留标题、列表、表格、链接结构的干净 <strong>Markdown</strong>，专为 LLM 文本管线设计；<code>pip install 'markitdown[all]'</code> 后用 <code>markitdown file.pdf -o out.md</code> 或管道调用，另带 <code>markitdown-mcp</code> 包可接 MCP。注意：图片描述与语音转写依赖联网服务；处理不可信输入时用最窄的 <code>convert_*</code> 接口。</p>
+          <div class="card-foot">
+            <span class="host">github.com/microsoft/markitdown</span>
+            <a class="link" href="https://github.com/microsoft/markitdown" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>awesome-muse-skills</h3>
+              <p class="sub">现成 Agent Skills 合集 · 3,486 个 SKILL.md · MIT · ★1,157</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">可移植的 <strong>SKILL.md</strong> 技能合集（<strong>MIT</strong>，GitHub <strong>★1,157</strong> / 216 Fork，2026-12-30 GitHub API 实查）：<strong>951 个原创 + 2,535 个收录 = 3,486 个技能</strong>，适用于 Muse 及其他支持 SKILL.md 的 Agent（Claude / ChatGPT / Grok / Antigravity）。用法：打开在线 catalog 搜技能 → 打开对应 SKILL.md → 复制粘贴即可，完全免费。安全提示：原创为纯文档 Markdown、收录为固定版本快照（2026-12-27 已移除 25 个攻击型导入），安装前仍请先读一遍技能内容。</p>
+          <div class="card-foot">
+            <span class="host">github.com/aicodedecode/awesome-muse-skills</span>
+            <a class="link" href="https://github.com/aicodedecode/awesome-muse-skills" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>cf-borrowed-exit</h3>
+              <p class="sub">出口纯净度自动验收脚本 + 脱敏清单 · ★157 · 未声明许可证</p>
+            </div>
+            <span class="tag lim">参考</span>
+          </div>
+          <p class="spec">开源的 Muse 部署包（GitHub <strong>★157</strong> / 55 Fork，未声明 LICENSE，2026-12-30 GitHub API 实查）：最值得借鉴的是自带 <strong>出口纯净度自动验收</strong> 三件套 —— <code>verify/verify.sh</code> 经本地 SOCKS 代理真实拨号 3 次测 <code>generate_204</code>，再查出口的 <strong>ASN / org / hosting / proxy</strong> 标记并自动给出 <strong>Residential / Datacentre / Unverified</strong> 分类；另附 <code>DESENSITIZATION-CHECKLIST.md</code> 脱敏清单（真实 IP 只留 <code>*.*.*.*</code>，不写真实主机名 / UUID / 订阅链接）。脚本本身不含任何真实 IP、主机名或凭据；仓库未声明开源许可证，仅供参考借用其验收方法。</p>
+          <div class="card-foot">
+            <span class="host">github.com/free-dam-man/cf-borrowed-exit</span>
+            <a class="link" href="https://github.com/free-dam-man/cf-borrowed-exit" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>Kitesurf</h3>
+              <p class="sub">Cloudflare Workers 无状态 Agent 浏览器 · Apache-2.0 · 免注册免 Key</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">Cloudflare 开源的实验性<strong>无状态浏览器引擎</strong>（<strong>Apache-2.0</strong>，<code>cloudflare/kitesurf</code> ★3,213，2026-12-30 实查）：完全跑在 Cloudflare Workers 上，抓页面、执行 JS、布局绘制，对外说 <strong>Chrome DevTools Protocol（CDP）</strong>，现成的 DevTools / Playwright 类工具可直接驱动，不需要 Chromium 进程或容器。实测免注册、免 API Key：<code>kitesurf.dev</code> HTTP 200（0.07s），<code>/html?url=</code> 直接返回渲染后的 HTML（<code>example.com</code> 200 / 0.67s），页面内还可直接出截图 / PDF / Console。</p>
+          <div class="card-foot">
+            <span class="host">kitesurf.dev</span>
+            <a class="link" href="https://kitesurf.dev/" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
@@ -915,7 +990,7 @@ footer a:hover{border-bottom-color:currentColor}
 
 <footer>
   <div class="wrap">
-    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 21:55 CST</p>
+    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 22:10 CST</p>
     <p>只收录公开免费资源资讯，不卖课、不接广、不放任何私密信息。姊妹站：<a href="http://ryan2027.loc.cc/" target="_blank" rel="noopener">AI Agent 速查页</a></p>
   </div>
 </footer>
