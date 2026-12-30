@@ -117,10 +117,10 @@ footer a:hover{border-bottom-color:currentColor}
     <h1>免费资源资讯 · 实测避坑</h1>
     <p class="hero-sub">只写免费资源资讯：已实测免卡可用的免费机器与 API、核实后决定不领的避坑榜，以及公开优质情报源。不卖课、不接广、不放任何私密信息。</p>
     <p class="hero-meta">
-      <span class="pill">16 个实测可用</span>
-      <span class="pill">9 条避坑</span>
+      <span class="pill">31 个实测可用</span>
+      <span class="pill">12 条避坑</span>
       <span class="pill">2 个情报源</span>
-      <span>最后更新：2026-12-30 17:12 CST</span>
+      <span>最后更新：2026-12-30 18:55 CST</span>
     </p>
   </div>
 </header>
@@ -128,9 +128,9 @@ footer a:hover{border-bottom-color:currentColor}
 <nav class="nav" aria-label="筛选与搜索">
   <div class="nav-in">
     <div class="tabs" role="tablist" aria-label="内容分类">
-      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">36</span></button>
-      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="free">可用资源<span class="n">25</span></button>
-      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="pit">避坑榜<span class="n">9</span></button>
+      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">45</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="free">可用资源<span class="n">31</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="pit">避坑榜<span class="n">12</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="intel">情报源<span class="n">2</span></button>
     </div>
     <div class="nav-right">
@@ -143,7 +143,7 @@ footer a:hover{border-bottom-color:currentColor}
   </div>
 </nav>
 
-<div class="statusbar" id="statusbar">共收录 29 条 · 当前显示 29 条</div>
+<div class="statusbar" id="statusbar">共收录 45 条 · 当前显示 45 条</div>
 
 <main>
 
@@ -156,6 +156,96 @@ footer a:hover{border-bottom-color:currentColor}
       </div>
 
       <div class="grid">
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>here.now</h3>
+              <p class="sub">Agent 即时静态托管</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">Free 账号（邮箱验证码换 API key，三步 API 发布）<strong>10 GB 存储 / 500 站</strong>、永久站点；匿名发布 24 小时过期；支持访问控制、自定义域名与站点数据分析。已实测发布「免费资源雷达」静态快照（HTTP 200）。</p>
+          <div class="card-foot">
+            <span class="host">here.now</span>
+            <a class="link" href="https://here.now/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>deed.page</h3>
+              <p class="sub">免注册永久静态托管</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">Free：<strong>25 站 × 25 MB</strong>、免注册免邮箱，一次 PUT/POST 上传（tar.gz 或单文件）即得永久 HTTPS 地址并返回 owner token；60 次发布/小时、保留 5 个版本；免费站右下角有小角标。已实测发布 2 文件静态快照（HTTP 200，0.23 s）。</p>
+          <div class="card-foot">
+            <span class="host">deed.page</span>
+            <a class="link" href="https://deed.page/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>Zipsite</h3>
+              <p class="sub">免账号 API 静态托管 · 奥地利</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">免费个人站：<strong>每版本 250 MB</strong>、免注册（POST /api/register 换 token）上传 zip 即上线，保留 3 个版本，内置表单与计数器；EU 托管（GDPR）。仅限个人站，商业站需先联系。</p>
+          <div class="card-foot">
+            <span class="host">zipsite.eu</span>
+            <a class="link" href="https://zipsite.eu/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>Sobolak</h3>
+              <p class="sub">免费 5 GB 静态主机 · 北美</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">Free：<strong>1 站 5 GB</strong>、免卡、HTTPS、自带 *.sobolak.site 地址；邮箱 + 密码 + 邮箱验证码注册（18+）；PHP / WordPress 仅付费档。北美自有硬件，实测上传 index.html + latest.json 即时上线（HTTP 200）。</p>
+          <div class="card-foot">
+            <span class="host">sobolak.org</span>
+            <a class="link" href="https://sobolak.org/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>轻页 LightPage</h3>
+              <p class="sub">免费 HTML / Markdown 托管</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">免费：HTML / Markdown / TXT / 静态目录发布成可分享链接，<strong>首次发布无需登录</strong>、作品无到期、更新链接不变；支持访问密码与访问统计；官方 Skill 可让 Agent 直接发布。已实测发布静态快照（HTTP 200，1.2 s）。</p>
+          <div class="card-foot">
+            <span class="host">lightpage.hqdx.store</span>
+            <a class="link" href="https://lightpage.hqdx.store/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>Milliseconds</h3>
+              <p class="sub">决策小模型 API（classify / extract）</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">Test 免费档：<strong>每月 1.25 亿 input tokens</strong>、免卡、30 次/分；模型 decision-machine-1 做分类、是/否、打分、抽取字段、实体与核验；生产 $0.04 / M input。实测 classify HTTP 200，0.63 s。</p>
+          <div class="card-foot">
+            <span class="host">milliseconds.ai</span>
+            <a class="link" href="https://milliseconds.ai/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
 
         <article class="card-item" data-cat="free">
           <div class="card-head">
@@ -549,6 +639,39 @@ footer a:hover{border-bottom-color:currentColor}
         <article class="card-item" data-cat="pit">
           <div class="card-head">
             <div>
+              <h3>Daytona</h3>
+              <p class="sub">免费算力需绑卡</p>
+            </div>
+            <span class="tag no">不推荐</span>
+          </div>
+          <p class="spec">个人组织 <strong>$100 免费算力要加卡</strong>（另 $100 验邮箱），不绑卡无免费额度。</p>
+        </article>
+
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>NameOcean 免费服务器</h3>
+              <p class="sub">必须绑卡 + 禁代理</p>
+            </div>
+            <span class="tag no">不推荐</span>
+          </div>
+          <p class="spec">官方写明 free plan <strong>402 card_required（必须绑卡）</strong>，且用于 VPN / 代理违规；当时免费容量已满仅能人工审核。</p>
+        </article>
+
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>「每天 100 亿 token」免费 API</h3>
+              <p class="sub">野鸡破甲中转</p>
+            </div>
+            <span class="tag no">不推荐</span>
+          </div>
+          <p class="spec">原帖已删（404）；同贴讨论指为境外毛子站、<strong>只能 Google 登录</strong>、绑 TG 才能升级、被指「应该卖数据的」，并含破甲模型。</p>
+        </article>
+
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
               <h3>Switched Cloud / Zaleris</h3>
               <p class="sub">共享 LXC</p>
             </div>
@@ -691,7 +814,7 @@ footer a:hover{border-bottom-color:currentColor}
 
       </div>
 
-      <p class="note">说明：以上信息核验于 2026-12-30 17:12 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
+      <p class="note">说明：以上信息核验于 2026-12-30 18:55 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
     </div>
   </section>
 
@@ -701,7 +824,7 @@ footer a:hover{border-bottom-color:currentColor}
 
 <footer>
   <div class="wrap">
-    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 17:12 CST</p>
+    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 18:55 CST</p>
     <p>只收录公开免费资源资讯，不卖课、不接广、不放任何私密信息。姊妹站：<a href="http://ryan2027.loc.cc/" target="_blank" rel="noopener">AI Agent 速查页</a></p>
   </div>
 </footer>
