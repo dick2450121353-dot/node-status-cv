@@ -117,10 +117,10 @@ footer a:hover{border-bottom-color:currentColor}
     <h1>免费资源资讯 · 实测避坑</h1>
     <p class="hero-sub">只写免费资源资讯：已实测免卡可用的免费机器与 API、核实后决定不领的避坑榜，以及公开优质情报源。不卖课、不接广、不放任何私密信息。</p>
     <p class="hero-meta">
-      <span class="pill">12 个实测可用</span>
+      <span class="pill">15 个实测可用</span>
       <span class="pill">9 条避坑</span>
       <span class="pill">2 个情报源</span>
-      <span>最后更新：2026-12-30 15:36 CST</span>
+      <span>最后更新：2026-12-30 17:05 CST</span>
     </p>
   </div>
 </header>
@@ -128,8 +128,8 @@ footer a:hover{border-bottom-color:currentColor}
 <nav class="nav" aria-label="筛选与搜索">
   <div class="nav-in">
     <div class="tabs" role="tablist" aria-label="内容分类">
-      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">25</span></button>
-      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="free">可用资源<span class="n">14</span></button>
+      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">28</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="free">可用资源<span class="n">17</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="pit">避坑榜<span class="n">9</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="intel">情报源<span class="n">2</span></button>
     </div>
@@ -143,7 +143,7 @@ footer a:hover{border-bottom-color:currentColor}
   </div>
 </nav>
 
-<div class="statusbar" id="statusbar">共收录 25 条 · 当前显示 25 条</div>
+<div class="statusbar" id="statusbar">共收录 28 条 · 当前显示 28 条</div>
 
 <main>
 
@@ -367,6 +367,51 @@ footer a:hover{border-bottom-color:currentColor}
           </div>
         </article>
 
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>Deutsche Cloud</h3>
+              <p class="sub">免费云主机 · 德国 1C/2GB</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">新号送 <strong>€20 启动额度</strong>（免卡）；之后永久免费：<strong>1 vCPU / 2GB 机器</strong>（空闲休眠，每月 100 小时）+ 5GB 对象存储 + 1GB 私有 Git + 每月 500 分钟 CI + 1 个 starter app。另有 <strong>2 vCPU / 4GB ARM 机 €0.013/时</strong>（€8.11/月封顶）。实测：Ubuntu 24.04 约 12 秒起机，出口德国 Hetzner；免费机在自有宿主机上无公网 IPv4，弹性 IP 目前绑不上，只能走平台终端。</p>
+          <div class="card-foot">
+            <span class="host">deutschecloud.de</span>
+            <a class="link" href="https://www.deutschecloud.de/en/pricing/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>ExtraOrbital</h3>
+              <p class="sub">免注册领取 · Redis/Mongo/S3 + AI 额度</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">免卡 Free：<strong>$5 AI 网关额度</strong>（OpenRouter 小模型，实测 gpt-4o-mini / deepseek-chat 可用）+ <strong>Upstash Redis</strong>（256MB / 每月 50 万命令）+ <strong>MongoDB 512MB</strong> + <strong>S3 1GB</strong> + Vector 1GB；登录用邮箱验证码，也可先跑 <code>npx extraorbital</code> 免注册开资源。30 天不用会自动删除。</p>
+          <div class="card-foot">
+            <span class="host">extraorbital.dev</span>
+            <a class="link" href="https://extraorbital.dev/pricing" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>Beacon</h3>
+              <p class="sub">免费静态托管 + Workers / D1</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">免卡 Free（邮箱验证码登录）：无限静态站点、<strong>25 个 Workers + 每天 2 万请求</strong>、<strong>1 个 D1 SQL 库 100MiB</strong>、10GB 文件存储；匿名发布 24 小时。已实测部署资源聚合 Worker（/latest 汇总 5 个来源、/health 200），Cloudflare 边缘节点。</p>
+          <div class="card-foot">
+            <span class="host">beacon.host</span>
+            <a class="link" href="https://beacon.host/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
@@ -526,7 +571,7 @@ footer a:hover{border-bottom-color:currentColor}
 
       </div>
 
-      <p class="note">说明：以上信息核验于 2026-12-30 14:45 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
+      <p class="note">说明：以上信息核验于 2026-12-30 17:05 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
     </div>
   </section>
 
@@ -536,7 +581,7 @@ footer a:hover{border-bottom-color:currentColor}
 
 <footer>
   <div class="wrap">
-    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 15:36 CST</p>
+    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 17:05 CST</p>
     <p>只收录公开免费资源资讯，不卖课、不接广、不放任何私密信息。姊妹站：<a href="http://ryan2027.loc.cc/" target="_blank" rel="noopener">AI Agent 速查页</a></p>
   </div>
 </footer>
