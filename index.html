@@ -120,8 +120,8 @@ footer a:hover{border-bottom-color:currentColor}
       <span class="pill">31 个实测可用</span>
       <span class="pill">12 条避坑</span>
       <span class="pill">2 个情报源</span>
-      <span class="pill">1 个开源工具</span>
-      <span>最后更新：2026-12-30 21:17 CST</span>
+      <span class="pill">4 个开源工具</span>
+      <span>最后更新：2026-12-30 21:40 CST</span>
     </p>
   </div>
 </header>
@@ -129,11 +129,11 @@ footer a:hover{border-bottom-color:currentColor}
 <nav class="nav" aria-label="筛选与搜索">
   <div class="nav-in">
     <div class="tabs" role="tablist" aria-label="内容分类">
-      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">46</span></button>
+      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">49</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="free">可用资源<span class="n">31</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="pit">避坑榜<span class="n">12</span></button>
       <button type="button" class="tab" role="tab" aria-selected="false" data-filter="intel">情报源<span class="n">2</span></button>
-      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="tools">开源工具<span class="n">1</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="tools">开源工具<span class="n">4</span></button>
     </div>
     <div class="nav-right">
       <label class="search">
@@ -816,7 +816,7 @@ footer a:hover{border-bottom-color:currentColor}
 
       </div>
 
-      <p class="note">说明：以上信息核验于 2026-12-30 21:17 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
+      <p class="note">说明：以上信息核验于 2026-12-30 21:40 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
     </div>
   </section>
 
@@ -845,6 +845,51 @@ footer a:hover{border-bottom-color:currentColor}
           </div>
         </article>
 
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>pstack</h3>
+              <p class="sub">Cursor 官方插件 · Agent 工程方法论技能包 · MIT</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">前 Meta / Netflix / Cursor 工程师、React 核心团队 Lauren Tan（poteto）开源的 <strong>Agent 工程方法论</strong>插件（MIT，v0.15.51）：<strong>60 个 Skills</strong>（含 <strong>24 条工程原则</strong>）+ <strong>22 个 Playbooks</strong>（investigation / bug-fix / perf / hillclimb / feature / refactoring / prototype / eval / shipping / autonomous-run 等）。入口 <code>/poteto-mode</code> 按任务自动选剧本并路由到对应技能。核心主张「想快先深」：先复现再修、脚本化验收（create-verification-skill）、把重复纠正固化成规则 / 类型 / 测试（correct）、删掉没用的说明文字（no-prose）、用真实运行证明而非「能编译」（prove-it-works）。</p>
+          <div class="card-foot">
+            <span class="host">github.com/cursor/plugins · pstack</span>
+            <a class="link" href="https://github.com/cursor/plugins/blob/main/pstack/README.md" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>colab-mcp</h3>
+              <p class="sub">Google 官方 Colab MCP 服务器 · Python</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">Google Colab 官方开源的 <strong>MCP 服务器</strong>（<strong>Apache-2.0</strong>，★2,332 / Fork 368）：把本地 AI Agent 桥接到浏览器里的 Colab 会话，用 <code>uvx git+https://github.com/googlecolab/colab-mcp</code> 挂进 MCP 配置即可。要求本地客户端支持 <code>notifications/tools/list_changed</code>（如 Gemini CLI、Claude Code、Windsurf）。适合让 Agent 直接在 Colab 会话里执行代码的工作流。</p>
+          <div class="card-foot">
+            <span class="host">github.com/googlecolab/colab-mcp</span>
+            <a class="link" href="https://github.com/googlecolab/colab-mcp" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>magic-scraper</h3>
+              <p class="sub">本地网页 / API / 文档转 JSON·CSV 抓取器（CLI + MCP）· MIT</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">Python 3.11+ 的本地抓取工具（<strong>MIT</strong>，★630 / Fork 84）：把网页、API 与文档抽成 <strong>JSON / CSV</strong>，终端 CLI 与 <strong>MCP</strong> 两种用法。卖点是<strong>可追溯 + 断点续抓</strong>：每个字段能追到来源（open_graph / microdata / visible），多页目录抓取中断后可接着跑，导出前检查 <code>stop</code> / <code>coverage</code> / <code>warnings</code>，支持 <code>--strict</code> 把不确定行留待复核。</p>
+          <div class="card-foot">
+            <span class="host">github.com/Abomination81/magic-scraper</span>
+            <a class="link" href="https://github.com/Abomination81/magic-scraper" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
@@ -855,7 +900,7 @@ footer a:hover{border-bottom-color:currentColor}
 
 <footer>
   <div class="wrap">
-    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 21:17 CST</p>
+    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 21:40 CST</p>
     <p>只收录公开免费资源资讯，不卖课、不接广、不放任何私密信息。姊妹站：<a href="http://ryan2027.loc.cc/" target="_blank" rel="noopener">AI Agent 速查页</a></p>
   </div>
 </footer>
