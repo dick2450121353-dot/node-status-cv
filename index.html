@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#3454d1">
-<meta name="description" id="meta-desc" content="公益工具箱：亲测过的免费云资源与托管避坑榜、小白自建节点避坑指南，以及 44 张卡片的 AI Agent 速查页入口。不卖课、不接广、不贴私密节点。">
-<title>公益工具箱 · 实测避坑</title>
+<meta name="description" content="免费资源资讯：已实测免卡可用的免费云沙盒、云电脑、免费模型 API 与托管，避坑榜与公开优质情报源。截至 2026-12-30。">
+<title>免费资源资讯 · 实测避坑</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233454d1'/%3E%3Cpath d='M18 33l10 10 18-22' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -15,7 +15,6 @@
   --brand:#3454d1; --brand-dark:#2843b8; --brand-ink:#24399b; --brand-soft:#eef1ff;
   --ok-bg:#e3f6e9; --ok-ink:#137333; --ok-line:#b6e2c4;
   --lim-bg:#fff4e0; --lim-ink:#8a5300; --lim-line:#f3d49a;
-  --pit-bg:#fff0e8; --pit-ink:#b54708; --pit-line:#f7c9a8;
   --no-bg:#fdecea; --no-ink:#b42318; --no-line:#f5c2bd;
   --radius:16px;
   --shadow:0 1px 2px rgba(20,30,60,.04), 0 8px 24px rgba(20,30,60,.05);
@@ -30,17 +29,16 @@ a{color:var(--brand)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 
 /* ---------- Hero ---------- */
-.hero{background:var(--hero);border-bottom:1px solid var(--line);padding:44px 0 34px}
-.kicker{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--brand);text-transform:uppercase}
-.hero h1{margin:0 0 12px;font-size:clamp(28px, 4.4vw, 40px);line-height:1.15;font-weight:800;letter-spacing:-.01em}
-.hero-sub{margin:0;max-width:660px;font-size:16px;line-height:1.7;color:var(--muted)}
-.hero-actions{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.jump{display:inline-flex;align-items:center;gap:6px;background:var(--brand);color:#fff;text-decoration:none;font-size:14px;font-weight:700;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(52,84,209,.28);transition:background .18s, transform .18s}
-.jump:hover{background:var(--brand-dark);transform:translateY(-1px)}
-.hero-meta{font-size:13px;color:var(--muted)}
+.hero{background:var(--hero);border-bottom:1px solid var(--line);padding:40px 0 30px}
+.kicker{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--brand);text-transform:uppercase}
+.hero h1{margin:0 0 12px;font-size:clamp(27px, 4.2vw, 38px);line-height:1.18;font-weight:800;letter-spacing:-.01em}
+.hero-sub{margin:0;max-width:680px;font-size:15.5px;line-height:1.7;color:var(--muted)}
+.hero-meta{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:650;color:var(--ink-2)}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:#1a9e55}
 
 /* ---------- Sticky nav ---------- */
-.nav{position:sticky;top:0;z-index:30;background:rgba(246,247,251,.86);backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:30;background:rgba(246,247,251,.88);backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
 .nav-in{max-width:1080px;margin:0 auto;padding:10px 20px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .tabs{display:flex;gap:4px;flex-wrap:nowrap;background:#fff;border:1px solid var(--line);padding:4px;border-radius:999px;box-shadow:0 1px 2px rgba(20,30,60,.04);max-width:100%}
 .tab{appearance:none;border:0;background:transparent;font:inherit;font-size:14px;font-weight:700;color:var(--muted);padding:7px 13px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .15s, color .15s;line-height:1.3}
@@ -54,10 +52,6 @@ a{color:var(--brand)}
 .search svg{flex:none;color:var(--muted)}
 .search input{border:0;outline:0;font:inherit;font-size:14px;width:100%;min-width:0;background:transparent;color:var(--ink)}
 .search kbd{flex:none;font-family:var(--mono);font-size:11px;color:var(--muted);background:var(--line-2);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
-.lang{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;flex:none;box-shadow:0 1px 2px rgba(20,30,60,.04)}
-.lang-btn{appearance:none;border:0;background:transparent;font:inherit;font-size:13px;font-weight:800;color:var(--muted);padding:6px 11px;border-radius:999px;cursor:pointer;line-height:1.2;transition:background .15s, color .15s}
-.lang-btn:hover{color:var(--ink)}
-.lang-btn.is-active{background:var(--brand);color:#fff;box-shadow:0 3px 10px rgba(52,84,209,.25)}
 
 /* ---------- Main / sections ---------- */
 main{padding-bottom:8px}
@@ -66,76 +60,52 @@ main{padding-bottom:8px}
 .sec-head{margin:0 0 14px}
 .sec-head h2{margin:0;font-size:20px;line-height:1.35;font-weight:800;letter-spacing:-.005em;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .sec-num{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--brand);background:var(--brand-soft);border-radius:8px;padding:2px 8px;letter-spacing:.03em}
-.lead{margin:6px 0 0;font-size:13.5px;color:var(--muted);max-width:760px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px;align-items:start}
+.lead{margin:6px 0 0;font-size:13.5px;color:var(--muted);max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;align-items:stretch}
 
 /* ---------- Cards ---------- */
-.card-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;box-shadow:var(--shadow);transition:box-shadow .18s, transform .18s, border-color .18s;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:17px 17px 15px;box-shadow:var(--shadow);transition:box-shadow .18s, transform .18s, border-color .18s;display:flex;flex-direction:column;gap:10px;min-width:0}
 .card-item:hover{box-shadow:var(--shadow-hover);transform:translateY(-1px);border-color:#d6dbeb}
 .card-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
 .card-head>div{min-width:0}
-.card-head h3{margin:0;font-size:17px;line-height:1.35;font-weight:750;letter-spacing:-.005em;overflow-wrap:break-word}
-.sub{margin:3px 0 0;font-size:13px;color:var(--muted)}
-.tag{flex:none;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:750;padding:4px 10px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.card-head h3{margin:0;font-size:16.5px;line-height:1.35;font-weight:750;letter-spacing:-.005em;overflow-wrap:break-word}
+.sub{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+.tag{flex:none;display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:750;padding:3px 9px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
 .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
 .tag.ok{color:var(--ok-ink);background:var(--ok-bg);border-color:var(--ok-line)}
 .tag.lim{color:var(--lim-ink);background:var(--lim-bg);border-color:var(--lim-line)}
-.tag.pit{color:var(--pit-ink);background:var(--pit-bg);border-color:var(--pit-line)}
 .tag.no{color:var(--no-ink);background:var(--no-bg);border-color:var(--no-line)}
-
-.blk{display:grid;grid-template-columns:46px 1fr;gap:10px;align-items:start;font-size:14px;line-height:1.65}
-.blk-k{font-size:12px;font-weight:750;text-align:center;padding:2px 0;border-radius:6px;letter-spacing:.02em}
-.blk.good .blk-k{color:var(--ok-ink);background:var(--ok-bg)}
-.blk.bad .blk-k{color:var(--pit-ink);background:var(--pit-bg)}
-.blk ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
-.blk li{position:relative;padding-left:13px;color:var(--ink-2)}
-.blk li::before{content:"";position:absolute;left:1px;top:.66em;width:5px;height:5px;border-radius:50%}
-.blk.good li::before{background:var(--ok-ink);opacity:.5}
-.blk.bad li::before{background:var(--pit-ink);opacity:.6}
-
-/* ---------- Guide cards ---------- */
-.guide-head{display:flex;gap:10px;align-items:baseline}
-.num{flex:none;font-family:var(--mono);font-size:12px;font-weight:800;color:var(--brand);background:var(--brand-soft);border-radius:8px;padding:3px 7px;letter-spacing:.04em}
-.guide-head h3{margin:0;font-size:16.5px;line-height:1.4;font-weight:750;letter-spacing:-.005em}
-.body{margin:0;font-size:14.5px;line-height:1.78;color:var(--ink-2)}
-.body strong{color:var(--ink);font-weight:700}
-.body code{font-family:var(--mono);font-size:.88em;background:var(--line-2);padding:1px 5px;border-radius:5px;color:var(--ink)}
-.takeaway{margin:0;font-size:13.5px;line-height:1.6;color:var(--brand-ink);background:var(--brand-soft);border-radius:10px;padding:9px 12px;display:flex;gap:8px;align-items:baseline}
-.takeaway .lbl{flex:none;font-size:11px;font-weight:800;letter-spacing:.02em;background:#fff;color:var(--brand);padding:2px 7px;border-radius:999px;white-space:nowrap}
-
-/* ---------- AI card ---------- */
-.ai-card{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit;background:linear-gradient(140deg,#ffffff 0%,#f4f7ff 55%,#eef8f5 100%);border:1px solid #d9e0f5;padding:22px;max-width:760px}
-.ai-card:hover{border-color:#b9c5f0}
-.ai-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.ai-badge{font-size:12.5px;font-weight:750;color:var(--brand);background:#fff;border:1px solid #cfd8f5;border-radius:999px;padding:4px 10px}
-.ai-card .arrow{font-size:20px;color:var(--brand)}
-.ai-card h3{font-size:20px;margin:0;font-weight:800;letter-spacing:-.005em}
-.ai-link{display:inline-flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13.5px;color:var(--muted);font-family:var(--mono)}
-.ai-link b{font-family:inherit;color:var(--brand);font-weight:750}
-.note{max-width:760px;margin:12px 0 0;font-size:13px;line-height:1.7;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:11px 14px}
-
-/* ---------- Empty / footer ---------- */
-.empty{padding:44px 16px;text-align:center;color:var(--muted);font-size:14.5px}
-.linkbtn{appearance:none;border:0;background:none;font:inherit;font-weight:700;color:var(--brand);cursor:pointer;text-decoration:underline;padding:0}
-footer{margin-top:44px;border-top:1px solid var(--line);padding:20px 0 44px;color:var(--muted);font-size:12.5px;line-height:1.85}
-footer p{margin:0}
+.spec{margin:0;font-size:14px;line-height:1.65;color:var(--ink-2)}
+.spec code{font-family:var(--mono);font-size:.88em;background:var(--line-2);padding:1px 5px;border-radius:5px;color:var(--ink)}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px;border-top:1px solid var(--line-2)}
+.host{font-family:var(--mono);font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.link{display:inline-flex;align-items:center;gap:4px;flex:none;font-size:13px;font-weight:750;text-decoration:none;background:var(--brand-soft);color:var(--brand-ink);padding:6px 11px;border-radius:999px;transition:background .15s,color .15s}
+.link:hover{background:var(--brand);color:#fff}
+.pit-list{margin:0;padding:0 0 0 18px;font-size:14px;line-height:1.75;color:var(--ink-2)}
+.pit-list li{margin:0 0 2px}
+.pit-list strong{color:var(--ink);font-weight:750}
+.note{max-width:780px;margin:14px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:10px 14px}
+.empty{padding:36px 16px;text-align:center;color:var(--muted);font-size:14px}
 .is-hidden{display:none !important}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:20px 0 40px;color:var(--muted);font-size:12.5px;line-height:1.85}
+footer p{margin:0}
+footer a{color:var(--brand-ink);text-decoration:none;font-weight:650;border-bottom:1px solid rgba(36,57,155,.25)}
+footer a:hover{border-bottom-color:currentColor}
 
 @media (max-width:760px){
   .wrap{padding:0 16px}
-  .hero{padding:28px 0 22px}
+  .hero{padding:26px 0 20px}
   .hero-sub{font-size:15px}
   .nav-in{padding:9px 16px;gap:8px}
   .tabs{width:100%;overflow-x:auto;justify-content:flex-start;border-radius:14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
   .tabs::-webkit-scrollbar{display:none}
   .tab{flex:1 0 auto;text-align:center}
-  .nav-right{width:100%;flex-wrap:wrap}
-  .search{max-width:none;flex:1 1 180px}
+  .nav-right{width:100%}
+  .search{max-width:none;flex:1 1 100%}
   .statusbar{padding:14px 16px 0}
   .section{scroll-margin-top:150px}
   .grid{grid-template-columns:1fr}
-  .card-head{flex-wrap:wrap}
-  footer{padding-bottom:36px}
+  footer{padding-bottom:34px}
 }
 </style>
 </head>
@@ -143,216 +113,197 @@ footer p{margin:0}
 
 <header class="hero">
   <div class="wrap">
-    <p class="kicker" data-i18n="hero.kicker">PUBLIC TOOLKIT · 更新于 2026-12-28</p>
-    <h1 data-i18n="hero.title">公益工具箱 · 实测避坑</h1>
-    <p class="hero-sub" data-i18n="hero.sub">不卖课、不接广、不贴私密节点。只整理亲测过的免费云资源、自建网络踩坑经验，和 AI Agent 速查入口。</p>
-    <div class="hero-actions">
-      <a class="jump" href="http://ryan2027.loc.cc/" target="_blank" rel="noopener" data-i18n="hero.jump">AI Agent 速查页（44 张卡片）→</a>
-      <span class="hero-meta" data-i18n="hero.meta">7 个免费资源 · 7 条避坑经验 · 1 个速查入口</span>
-    </div>
+    <p class="kicker">FREE RESOURCE INTEL · 免费资源资讯</p>
+    <h1>免费资源资讯 · 实测避坑</h1>
+    <p class="hero-sub">只写免费资源资讯：已实测免卡可用的免费机器与 API、核实后决定不领的避坑榜，以及公开优质情报源。不卖课、不接广、不放任何私密信息。</p>
+    <p class="hero-meta">
+      <span class="pill">10 个实测可用</span>
+      <span class="pill">8 条避坑</span>
+      <span class="pill">2 个情报源</span>
+      <span>最后更新：2026-12-30 10:05 CST</span>
+    </p>
   </div>
 </header>
 
 <nav class="nav" aria-label="筛选与搜索">
   <div class="nav-in">
     <div class="tabs" role="tablist" aria-label="内容分类">
-      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all"><span data-i18n="tab.all">全部</span><span class="n">15</span></button>
-      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="free"><span data-i18n="tab.free">免费资源</span><span class="n">7</span></button>
-      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="guide"><span data-i18n="tab.guide">节点避坑</span><span class="n">7</span></button>
-      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="ai"><span data-i18n="tab.ai">AI 速查联动</span><span class="n">1</span></button>
+      <button type="button" class="tab is-active" role="tab" aria-selected="true" data-filter="all">全部<span class="n">20</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="free">可用资源<span class="n">10</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="pit">避坑榜<span class="n">8</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-filter="intel">情报源<span class="n">2</span></button>
     </div>
     <div class="nav-right">
       <label class="search">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-        <input id="q" type="search" placeholder="搜索：Cloudflare、住宅 IP、443、Tuta…" autocomplete="off" aria-label="搜索条目">
+        <input id="q" type="search" placeholder="搜索：沙盒、API、tokens、PostgreSQL…" autocomplete="off" aria-label="搜索条目">
         <kbd>/</kbd>
       </label>
-      <div class="lang" role="group" aria-label="语言切换 / Language">
-        <button type="button" class="lang-btn is-active" data-lang="zh" aria-pressed="true">中文</button>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-      </div>
     </div>
   </div>
 </nav>
 
-<div class="statusbar" id="statusbar">共收录 15 条 · 当前显示 15 条</div>
+<div class="statusbar" id="statusbar">共收录 20 条 · 当前显示 20 条</div>
 
 <main>
 
-  <!-- ================= 01 FREE ================= -->
+  <!-- ================= 01 可用资源 ================= -->
   <section class="section" id="free" data-cat="free">
     <div class="wrap">
       <div class="sec-head">
-        <h2><span class="sec-num">01</span><span data-i18n="sec1.title">免费云资源 &amp; 托管避坑榜</span></h2>
-        <p class="lead" data-i18n="sec1.lead">只收录真正上手用过的，按「能用于什么 + 真实限制」写清楚。标签分四档：亲测可用 / 有限制 / 注意坑点 / 不推荐（暂未收录「不推荐」条目）。</p>
+        <h2><span class="sec-num">01</span>已实测免卡可用免费资源（截至 2026-12-30）</h2>
+        <p class="lead">全部为免卡、免手机号即可开通的公开免费档。规格以官网当前政策为准，免费政策可能随时调整。</p>
       </div>
 
       <div class="grid">
 
-        <article class="card-item">
+        <article class="card-item" data-cat="free">
           <div class="card-head">
             <div>
-              <h3 data-i18n="f1.title">GitHub Pages</h3>
-              <p class="sub" data-i18n="f1.sub">静态建站首选</p>
+              <h3>PandaStack</h3>
+              <p class="sub">按量沙盒 · Firecracker</p>
             </div>
-            <span class="tag ok" data-i18n="tag.ok">亲测可用</span>
+            <span class="tag ok">已实测</span>
           </div>
-          <div class="blk good">
-            <span class="blk-k" data-i18n="lbl.pro">优点</span>
-            <ul>
-              <li data-i18n="f1.p1">免费托管 HTML / CSS / JS 静态页，零成本起步。</li>
-              <li data-i18n="f1.p2">支持自定义域名，自动签发 Let's Encrypt HTTPS。</li>
-            </ul>
-          </div>
-          <div class="blk bad">
-            <span class="blk-k" data-i18n="lbl.con">坑点</span>
-            <ul>
-              <li data-i18n="f1.c1">改完仓库内容后，偶尔要回 Settings → Pages 重新勾选 Enforce HTTPS，证书才会重新生效（重签）。</li>
-            </ul>
+          <p class="spec">每月 <strong>$5.40</strong> 免费额度，Firecracker 微虚拟机沙盒。</p>
+          <div class="card-foot">
+            <span class="host">pandastack.ai</span>
+            <a class="link" href="https://pandastack.ai/" target="_blank" rel="noopener">官网 →</a>
           </div>
         </article>
 
-        <article class="card-item">
+        <article class="card-item" data-cat="free">
           <div class="card-head">
             <div>
-              <h3 data-i18n="f2.title">Cloudflare Pages / Workers</h3>
-              <p class="sub" data-i18n="f2.sub">免费边缘托管</p>
+              <h3>PC Place</h3>
+              <p class="sub">云端 Linux 电脑</p>
             </div>
-            <span class="tag ok" data-i18n="tag.ok">亲测可用</span>
+            <span class="tag ok">已实测</span>
           </div>
-          <div class="blk good">
-            <span class="blk-k" data-i18n="lbl.pro">优点</span>
-            <ul>
-              <li data-i18n="f2.p1">全球 CDN 边缘网络，静态页打开快。</li>
-              <li data-i18n="f2.p2">免费额度大，适合静态页与轻量无服务器应用。</li>
-            </ul>
-          </div>
-          <div class="blk bad">
-            <span class="blk-k" data-i18n="lbl.con">坑点</span>
-            <ul>
-              <li data-i18n="f2.c1">绑定自定义域名要求 DNS 托管在 Cloudflare。</li>
-            </ul>
+          <p class="spec">新号 <strong>$3.00</strong> 额度，可开达拉斯 <strong>2GB</strong> Linux 云电脑。</p>
+          <div class="card-foot">
+            <span class="host">pc.place</span>
+            <a class="link" href="https://pc.place/" target="_blank" rel="noopener">官网 →</a>
           </div>
         </article>
 
-        <article class="card-item">
+        <article class="card-item" data-cat="free">
           <div class="card-head">
             <div>
-              <h3 data-i18n="f3.title">Altare Always Free 容器</h3>
-              <p class="sub" data-i18n="f3.sub">免费沙箱容器</p>
+              <h3>boxfor.ai</h3>
+              <p class="sub">临时 Ubuntu + GPU AI</p>
             </div>
-            <span class="tag lim" data-i18n="tag.lim">有限制</span>
+            <span class="tag ok">已实测</span>
           </div>
-          <div class="blk good">
-            <span class="blk-k" data-i18n="lbl.pro">优点</span>
-            <ul>
-              <li data-i18n="f3.p1">达拉斯免费档规格充足（4 GiB 内存级别）。</li>
-              <li data-i18n="f3.p2">自带免费 HTTPS / WebSocket 反代域名槽位。</li>
-            </ul>
-          </div>
-          <div class="blk bad">
-            <span class="blk-k" data-i18n="lbl.con">坑点</span>
-            <ul>
-              <li data-i18n="f3.c1">免费容器无 TUN / iptables 权限，玩法受限。</li>
-              <li data-i18n="f3.c2">重启后后台进程不会自启，得手动进控制台拉起。</li>
-              <li data-i18n="f3.c3">近期需关联自家 Matador 账号才能控制应用与启停。</li>
-              <li data-i18n="f3.c4">条款明确禁止公开代理 / VPN，是否使用请个人评估风险。</li>
-            </ul>
+          <p class="spec">免注册 <strong>72 小时</strong>临时 Ubuntu 环境，附带 <strong>150 次/天</strong> GPU AI。</p>
+          <div class="card-foot">
+            <span class="host">boxfor.ai</span>
+            <a class="link" href="https://boxfor.ai/" target="_blank" rel="noopener">官网 →</a>
           </div>
         </article>
 
-        <article class="card-item">
+        <article class="card-item" data-cat="free">
           <div class="card-head">
             <div>
-              <h3 data-i18n="f4.title">Tuta 免费邮箱</h3>
-              <p class="sub" data-i18n="f4.sub">免手机隐私邮箱</p>
+              <h3>Bivia by Articul8</h3>
+              <p class="sub">免费模型 API</p>
             </div>
-            <span class="tag lim" data-i18n="tag.lim">有限制</span>
+            <span class="tag ok">已实测</span>
           </div>
-          <div class="blk good">
-            <span class="blk-k" data-i18n="lbl.pro">优点</span>
-            <ul>
-              <li data-i18n="f4.p1">免手机、免卡、免实名、零人机验证即可注册 @tutamail.com。</li>
-              <li data-i18n="f4.p2">免费档 1 GB 容量。</li>
-            </ul>
-          </div>
-          <div class="blk bad">
-            <span class="blk-k" data-i18n="lbl.con">坑点</span>
-            <ul>
-              <li data-i18n="f4.c1">新号通常有 48 小时自动核准等待期。</li>
-              <li data-i18n="f4.c2">6 个月不登录会回收账号，务必存好 64 位恢复码。</li>
-            </ul>
+          <p class="spec"><strong>1.0B</strong> 免费 tokens；输出永久 <strong>$0</strong>。</p>
+          <div class="card-foot">
+            <span class="host">articul8.ai/bivia</span>
+            <a class="link" href="https://www.articul8.ai/bivia" target="_blank" rel="noopener">官网 →</a>
           </div>
         </article>
 
-        <article class="card-item">
+        <article class="card-item" data-cat="free">
           <div class="card-head">
             <div>
-              <h3 data-i18n="f5.title">URnetwork 免费档</h3>
-              <p class="sub" data-i18n="f5.sub">每日 30 GiB</p>
+              <h3>Meldport</h3>
+              <p class="sub">免费模型 API</p>
             </div>
-            <span class="tag lim" data-i18n="tag.lim">有限制</span>
+            <span class="tag ok">已实测</span>
           </div>
-          <div class="blk good">
-            <span class="blk-k" data-i18n="lbl.pro">优点</span>
-            <ul>
-              <li data-i18n="f5.p1">官方 App 免费用，可自选地区。</li>
-            </ul>
-          </div>
-          <div class="blk bad">
-            <span class="blk-k" data-i18n="lbl.con">坑点</span>
-            <ul>
-              <li data-i18n="f5.c1">免费托管代理节点大多是机房 IP；想锁定纯住宅需付费 Pro。</li>
-              <li data-i18n="f5.c2">免费托管代理有宽限期，到期前后要留意。</li>
-              <li data-i18n="f5.c3">手机端能直连官方 App 就别绕第三方中转，少一层更稳。</li>
-            </ul>
+          <p class="spec"><strong>3M tokens/月</strong>，含 3 个 <code>:free</code> 模型。</p>
+          <div class="card-foot">
+            <span class="host">meldport.com/free-models</span>
+            <a class="link" href="https://meldport.com/free-models" target="_blank" rel="noopener">官网 →</a>
           </div>
         </article>
 
-        <article class="card-item">
+        <article class="card-item" data-cat="free">
           <div class="card-head">
             <div>
-              <h3 data-i18n="f6.title">TheVibeHosting 匿名档</h3>
-              <p class="sub" data-i18n="f6.sub">256 MB 免费容器</p>
+              <h3>shipsite</h3>
+              <p class="sub">静态托管</p>
             </div>
-            <span class="tag pit" data-i18n="tag.pit">注意坑点</span>
+            <span class="tag ok">已实测</span>
           </div>
-          <div class="blk good">
-            <span class="blk-k" data-i18n="lbl.pro">优点</span>
-            <ul>
-              <li data-i18n="f6.p1">无需注册，发一次 POST 就能开出容器，并附带 HTTPS 子域。</li>
-            </ul>
-          </div>
-          <div class="blk bad">
-            <span class="blk-k" data-i18n="lbl.con">坑点</span>
-            <ul>
-              <li data-i18n="f6.c1">无网页控制台、无 HTTP 上传部署接口，必须能走非标 SSH 端口。</li>
-              <li data-i18n="f6.c2">适合本地有 SSH 终端的开发者，纯浏览器玩不转。</li>
-              <li data-i18n="f6.c3">闲置会自动休眠。</li>
-            </ul>
+          <p class="spec">免卡静态托管：<strong>1 站</strong>、<strong>50k 请求/月</strong>。</p>
+          <div class="card-foot">
+            <span class="host">shipsite.sh</span>
+            <a class="link" href="https://shipsite.sh/" target="_blank" rel="noopener">官网 →</a>
           </div>
         </article>
 
-        <article class="card-item">
+        <article class="card-item" data-cat="free">
           <div class="card-head">
             <div>
-              <h3 data-i18n="f7.title">NeoHeberg 免费机</h3>
-              <p class="sub" data-i18n="f7.sub">纯 IPv6 容器</p>
+              <h3>Aiven</h3>
+              <p class="sub">免费数据库</p>
             </div>
-            <span class="tag pit" data-i18n="tag.pit">注意坑点</span>
+            <span class="tag ok">已实测</span>
           </div>
-          <div class="blk good">
-            <span class="blk-k" data-i18n="lbl.pro">优点</span>
-            <ul>
-              <li data-i18n="f7.p1">法国纯 IPv6 小机。</li>
-            </ul>
+          <p class="spec">Free PostgreSQL：<strong>1 CPU / 1GB 内存 / 1GB 存储</strong>。</p>
+          <div class="card-foot">
+            <span class="host">aiven.io</span>
+            <a class="link" href="https://aiven.io/" target="_blank" rel="noopener">官网 →</a>
           </div>
-          <div class="blk bad">
-            <span class="blk-k" data-i18n="lbl.con">坑点</span>
-            <ul>
-              <li data-i18n="f7.c1">官网明确禁止 AI 助手 / 自动化操作客户区，违者永久封号。</li>
-              <li data-i18n="f7.c2">必须本人手动操作与续期，交给脚本代管等于封号。</li>
-            </ul>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>AgentKey</h3>
+              <p class="sub">API 工具平台</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec"><strong>10 credits/月</strong> 免费额度。</p>
+          <div class="card-foot">
+            <span class="host">console.agentkey.app</span>
+            <a class="link" href="https://console.agentkey.app/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>Kernel</h3>
+              <p class="sub">云浏览器</p>
+            </div>
+            <span class="tag ok">已实测</span>
+          </div>
+          <p class="spec">Free <strong>$0/月</strong> · <strong>$5 额度</strong> + <strong>5 并发</strong>云浏览器。</p>
+          <div class="card-foot">
+            <span class="host">kernel.sh</span>
+            <a class="link" href="https://www.kernel.sh/" target="_blank" rel="noopener">官网 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="free">
+          <div class="card-head">
+            <div>
+              <h3>Weeny Cloud</h3>
+              <p class="sub">免费云主机</p>
+            </div>
+            <span class="tag lim">候补中</span>
+          </div>
+          <p class="spec">永久 <strong>$0/月</strong>：1 CPU / 1GB 内存 / 10GB 磁盘 + 5GB S3；目前免费档候补排队中。</p>
+          <div class="card-foot">
+            <span class="host">weeny.cloud</span>
+            <a class="link" href="https://weeny.cloud/" target="_blank" rel="noopener">官网 →</a>
           </div>
         </article>
 
@@ -360,379 +311,214 @@ footer p{margin:0}
     </div>
   </section>
 
-  <!-- ================= 02 GUIDE ================= -->
-  <section class="section" id="guide" data-cat="guide">
+  <!-- ================= 02 避坑榜 ================= -->
+  <section class="section" id="pit" data-cat="pit">
     <div class="wrap">
       <div class="sec-head">
-        <h2><span class="sec-num">02</span><span data-i18n="sec2.title">小白自建节点避坑指南</span></h2>
-        <p class="lead" data-i18n="sec2.lead">只讲思路和实测结论，不贴任何私密节点、订阅链接或凭据。</p>
+        <h2><span class="sec-num">02</span>避坑榜（已核实不领 / 有硬门槛）</h2>
+        <p class="lead">看起来免费、实际有硬门槛或明显限制的资源，提前避坑。</p>
       </div>
 
       <div class="grid">
 
-        <article class="card-item">
-          <div class="guide-head">
-            <span class="num">01</span>
-            <h3 data-i18n="g1.title">为什么高端口直连经常不通？</h3>
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>Switched Cloud / Zaleris</h3>
+              <p class="sub">共享 LXC</p>
+            </div>
+            <span class="tag no">不推荐</span>
           </div>
-          <p class="body" data-i18n-html="g1.body">容器和家用宽带往往只放行少数端口，且境内网络对非标高端口直连拦截严重。实测下来的思路是：与其硬磕 UDP / 高端口直连，不如优先用 <strong>443 端口的 HTTPS / WebSocket 反代（套一层 CDN）</strong>来提高可达性——同一套服务，改走 443 反代之后才真正打通。</p>
-          <p class="takeaway"><span class="lbl" data-i18n="lbl.remember">一句话记住</span><span data-i18n="g1.take">能走 443 HTTPS/WebSocket 反代（套 CDN），就别死磕高端口直连。</span></p>
+          <p class="spec">强绑 Discord + 广告续期 + 共享 LXC。</p>
         </article>
 
-        <article class="card-item">
-          <div class="guide-head">
-            <span class="num">02</span>
-            <h3 data-i18n="g2.title">Cloudflare 优选入口到底改了什么？</h3>
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>briq.cloud</h3>
+              <p class="sub">必须绑卡</p>
+            </div>
+            <span class="tag no">不推荐</span>
           </div>
-          <p class="body" data-i18n-html="g2.body">很多人以为选了「香港 / 新加坡 / 日本」的优选域名，出口就变成亚洲了。其实<strong>优选域名只换了你连 Cloudflare 的入口边缘节点</strong>，源站还在原来的国家，所以最终出口 IP 不变；但它能显著降低抖动、提升下载速度——同一条源站，换优选入口后抖动从 132 ms 降到 22.8 ms，下载从 3.87 Mbps 提到 14.6 Mbps。</p>
-          <p class="takeaway"><span class="lbl" data-i18n="lbl.remember">一句话记住</span><span data-i18n="g2.take">优选域名只优化「你到 Cloudflare 的边缘」，不会改变源站出口国家。</span></p>
+          <p class="spec">必须绑卡才能解锁 <strong>€10</strong> 额度。</p>
         </article>
 
-        <article class="card-item">
-          <div class="guide-head">
-            <span class="num">03</span>
-            <h3 data-i18n="g3.title">0-RTT 与双用户分流怎么想？</h3>
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>Unikraft Cloud</h3>
+              <p class="sub">强绑手机</p>
+            </div>
+            <span class="tag no">不推荐</span>
           </div>
-          <p class="body" data-i18n-html="g3.body">启用 <code>0-RTT Early Data</code> 可以减少握手等待；在同一个监听端口按不同认证身份分流（比如直连线 / WARP 线 / 住宅线），维护成本最低，客户端也不用为每条线开一个服务端实例。一个实测细节：Early Data 走 <code>Sec-WebSocket-Protocol</code> 头时要使用<strong>无填充 base64url</strong>，末尾带 <code>=</code> 会直接返回 400。</p>
-          <p class="takeaway"><span class="lbl" data-i18n="lbl.remember">一句话记住</span><span data-i18n="g3.take">一个入口端口 + 多个认证身份，比开一堆实例省心得多。</span></p>
+          <p class="spec">风控强绑手机号。</p>
         </article>
 
-        <article class="card-item">
-          <div class="guide-head">
-            <span class="num">04</span>
-            <h3 data-i18n="g4.title">机房 IP、WARP 和住宅 IP 差别在哪？</h3>
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>aiwith.chat</h3>
+              <p class="sub">非 API</p>
+            </div>
+            <span class="tag no">不推荐</span>
           </div>
-          <p class="body" data-i18n-html="g4.body">云主机原生出口往往是数据中心 IP，风控高；套一层用户态 Cloudflare WARP 可以免费换一个出口、改善部分风控，但仍然是共享出口；真正的住宅 IP 更干净，不过免费来源波动极大，今天能用明天可能就失效。</p>
-          <p class="takeaway"><span class="lbl" data-i18n="lbl.remember">一句话记住</span><span data-i18n="g4.take">机房 IP 风控高，WARP 免费但共享，住宅干净但来源不稳。</span></p>
+          <p class="spec">仅网页聊天，非 API；5,000 豆仅约合 <strong>2 万 output tokens</strong>。</p>
         </article>
 
-        <article class="card-item">
-          <div class="guide-head">
-            <span class="num">05</span>
-            <h3 data-i18n="g5.title">为什么免费住宅隧道容易「假活」？</h3>
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>Photon</h3>
+              <p class="sub">绑卡 + 虚拟号</p>
+            </div>
+            <span class="tag no">不推荐</span>
           </div>
-          <p class="body" data-i18n-html="g5.body">像 VPNGate 这类志愿者节点掉线后，部分客户端进程<strong>不会退出，也不打任何报错日志</strong>——只看进程数以为全活着，实际请求全超时。坑点解法：必须用真实的 <code>generate_204</code> HTTPS 探测做心跳，发现不是 204 就自动换节点。我们最后就是靠一个每 120 秒探测一次的保活脚本，把 7 条日韩住宅线全部拉回可用。</p>
-          <p class="takeaway"><span class="lbl" data-i18n="lbl.remember">一句话记住</span><span data-i18n="g5.take">看进程数不等于活着，要用真实 generate_204 HTTPS 探测做心跳。</span></p>
+          <p class="spec">需要绑卡 + 虚拟号。</p>
         </article>
 
-        <article class="card-item">
-          <div class="guide-head">
-            <span class="num">06</span>
-            <h3 data-i18n="g6.title">别为硬件参数盲目加钱</h3>
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>Enzonic 免费游戏服</h3>
+              <p class="sub">非 VPS</p>
+            </div>
+            <span class="tag no">不推荐</span>
           </div>
-          <p class="body" data-i18n-html="g6.body">跨境网络体验的瓶颈通常是<strong>链路绕路和边缘节点质量</strong>，不是服务器的 CPU / 内存。先花最小成本跑通 1 条链路验证，再决定要不要扩容；免费档 4 GiB 内存的规格，已经比绝大多数人的实际需求宽裕。</p>
-          <p class="takeaway"><span class="lbl" data-i18n="lbl.remember">一句话记住</span><span data-i18n="g6.take">先花最小成本跑通 1 条链路，再决定要不要扩容。</span></p>
+          <p class="spec">非 VPS，需排队且禁止代理 / 隧道。</p>
         </article>
 
-        <article class="card-item">
-          <div class="guide-head">
-            <span class="num">07</span>
-            <h3 data-i18n="g7.title">账号与安全底线</h3>
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>Forkrail / ClawCloud Run</h3>
+              <p class="sub">登录受限或不可达</p>
+            </div>
+            <span class="tag no">不推荐</span>
           </div>
-          <p class="body" data-i18n-html="g7.body">公开分享时严禁放 UUID、密码、订阅链接、真实邮箱和恢复码；新站点注册前先确认它是否限制 AI 代操、是否强制绑卡 / 手机号，避免白忙活。本站只分享方法和结论，不附任何私密节点或凭据。</p>
-          <p class="takeaway"><span class="lbl" data-i18n="lbl.remember">一句话记住</span><span data-i18n="g7.take">UUID、密码、订阅链接、真实邮箱、恢复码，一律不公开。</span></p>
+          <p class="spec">仅支持 GitHub / Google 登录，或当前不可达。</p>
+        </article>
+
+        <article class="card-item" data-cat="pit">
+          <div class="card-head">
+            <div>
+              <h3>quevvy</h3>
+              <p class="sub">内测需邀请码</p>
+            </div>
+            <span class="tag no">不推荐</span>
+          </div>
+          <p class="spec">内测阶段，需邀请码才能使用。</p>
         </article>
 
       </div>
     </div>
   </section>
 
-  <!-- ================= 03 AI ================= -->
-  <section class="section" id="ai" data-cat="ai">
+  <!-- ================= 03 情报源 ================= -->
+  <section class="section" id="intel" data-cat="intel">
     <div class="wrap">
       <div class="sec-head">
-        <h2><span class="sec-num">03</span><span data-i18n="sec3.title">联动 AI Agent 速查页</span></h2>
-        <p class="lead" data-i18n="sec3.lead">同一个作者维护的另一张纯静态速查页，作为本工具箱的 AI 方法论延伸入口。</p>
+        <h2><span class="sec-num">03</span>公开优质情报源</h2>
+        <p class="lead">持续跟踪免费额度与政策变更的公开来源，适合自己订阅。</p>
       </div>
 
-      <a class="card-item ai-card" href="http://ryan2027.loc.cc/" target="_blank" rel="noopener">
-        <div class="ai-top">
-          <span class="ai-badge" data-i18n="ai.badge">44 张卡片 · 6 大分组 · 纯静态</span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </div>
-        <h3 data-i18n="ai.title">AI Agent 方法论 &amp; 技能速查页</h3>
-        <p class="body" data-i18n="ai.desc">纯静态、无广告，适合随时翻阅：Agent 工作流、提示词结构、工具调用与工程踩坑复盘。</p>
-        <span class="ai-link">http://ryan2027.loc.cc/ <b data-i18n="ai.open">打开速查页 →</b></span>
-      </a>
+      <div class="grid">
 
-      <p class="note" data-i18n="ai.note">关于 http 链接：ryan2027.loc.cc 的 HTTPS 证书还没签妥（用 https:// 打开会提示证书错误），所以这里直接给 http:// 直链，点开即可正常访问。页面纯静态、无广告、无外部脚本，会在新标签页打开。</p>
+        <article class="card-item" data-cat="intel">
+          <div class="card-head">
+            <div>
+              <h3>rockbenben / free-llm-intel</h3>
+              <p class="sub">GitHub · 双语 RSS / OPML</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">每日汇总官方免费 LLM 额度与政策变更，提供双语 RSS / OPML。</p>
+          <div class="card-foot">
+            <span class="host">github.com/rockbenben/free-llm-intel</span>
+            <a class="link" href="https://github.com/rockbenben/free-llm-intel" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="intel">
+          <div class="card-head">
+            <div>
+              <h3>free-resources-page</h3>
+              <p class="sub">免费资源汇总页</p>
+            </div>
+            <span class="tag ok">推荐</span>
+          </div>
+          <p class="spec">公开的免费资源汇总页，持续更新免费机器与 API 线索。</p>
+          <div class="card-foot">
+            <span class="host">free-resources-page.netlify.app</span>
+            <a class="link" href="https://free-resources-page.netlify.app/" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="note">说明：以上信息核验于 2026-12-30 10:05 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
     </div>
   </section>
 
-  <div class="empty is-hidden" id="empty">
-    <span data-i18n="empty.text">没有匹配的条目。换个关键词，或者</span>
-    <button type="button" class="linkbtn" id="reset" data-i18n="empty.btn">清空筛选</button>
-  </div>
+  <p class="empty is-hidden" id="empty">没有匹配的条目，换个关键词试试。</p>
 
 </main>
 
 <footer>
   <div class="wrap">
-    <p data-i18n="foot.1">公益整理 · 截至 2026-12-28 · 所有经验基于真实实测，如有过时欢迎以各平台最新官方条款为准</p>
-    <p data-i18n="foot.2">仅做经验分享，不提供代搭服务或私有订阅。</p>
+    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-30 10:05 CST</p>
+    <p>只收录公开免费资源资讯，不卖课、不接广、不放任何私密信息。姊妹站：<a href="http://ryan2027.loc.cc/" target="_blank" rel="noopener">AI Agent 速查页</a></p>
   </div>
 </footer>
 
 <script>
 (function(){
-  "use strict";
-
-  /* ---------- i18n ---------- */
-  var EN = {
-    "hero.kicker": "PUBLIC TOOLKIT · UPDATED 2026-12-28",
-    "hero.title": "The Public Toolkit · Real Tests, Real Caveats",
-    "hero.sub": "No courses, no ads, no private nodes. Just tested free cloud resources, hard-earned self-hosted network lessons, and a quick-reference hub for AI Agents.",
-    "hero.jump": "AI Agent Quick Reference (44 cards) →",
-    "hero.meta": "7 free resources · 7 pitfall lessons · 1 quick-ref hub",
-
-    "tab.all": "All",
-    "tab.free": "Free Cloud",
-    "tab.guide": "Node Pitfalls",
-    "tab.ai": "AI Quick Ref",
-    "search.ph": "Search: Cloudflare, residential IP, 443, Tuta…",
-
-    "lbl.pro": "Pros",
-    "lbl.con": "Pitfalls",
-    "lbl.remember": "Remember",
-    "tag.ok": "Verified",
-    "tag.lim": "Limited",
-    "tag.pit": "Caveats",
-    "tag.no": "Avoid",
-
-    "sec1.title": "Free Cloud Resources & Hosting Pitfall Watch",
-    "sec1.lead": "Only what we've actually used, written as \"what it's good for + its real limits\". Four badge levels: Verified / Limited / Caveats / Avoid (no \"Avoid\" entries yet).",
-    "sec2.title": "Self-Hosted Node Pitfalls: A Beginner's Guide",
-    "sec2.lead": "Just the mental models and test results — no private nodes, subscription links, or credentials.",
-    "sec3.title": "Companion: AI Agent Quick Reference",
-    "sec3.lead": "A second pure-static page by the same author — the AI methodology companion to this toolkit.",
-
-    "f1.title": "GitHub Pages",
-    "f1.sub": "Top pick for static sites",
-    "f1.p1": "Free hosting for HTML / CSS / JS static pages — zero cost to start.",
-    "f1.p2": "Custom domains supported, with automatic Let's Encrypt HTTPS.",
-    "f1.c1": "After pushing changes, you sometimes need to revisit Settings → Pages and re-tick Enforce HTTPS before the certificate takes effect again (re-issued).",
-
-    "f2.title": "Cloudflare Pages / Workers",
-    "f2.sub": "Free edge hosting",
-    "f2.p1": "Global CDN edge network — static pages load fast.",
-    "f2.p2": "Generous free tier; good for static sites and lightweight serverless apps.",
-    "f2.c1": "Binding a custom domain requires your DNS to be hosted on Cloudflare.",
-
-    "f3.title": "Altare Always Free Container",
-    "f3.sub": "Free sandbox container",
-    "f3.p1": "Generous free tier in Dallas (4 GiB RAM class).",
-    "f3.p2": "Comes with a free HTTPS / WebSocket reverse-proxy domain slot.",
-    "f3.c1": "No TUN / iptables privileges on the free container, so some networking tricks are off the table.",
-    "f3.c2": "Background processes do not restart themselves after a reboot — you have to start them again from the console.",
-    "f3.c3": "Recently you must link your own Matador account to manage apps and start/stop them.",
-    "f3.c4": "The terms explicitly ban public proxies / VPNs — decide for yourself whether the risk is acceptable.",
-
-    "f4.title": "Tuta Free Email",
-    "f4.sub": "No-phone privacy mailbox",
-    "f4.p1": "Sign up for @tutamail.com with no phone, no card, no ID, and zero CAPTCHA.",
-    "f4.p2": "Free tier includes 1 GB of storage.",
-    "f4.c1": "New accounts usually sit in a 48-hour automatic approval wait.",
-    "f4.c2": "Accounts inactive for 6 months get reclaimed — keep your 64-character recovery code safe.",
-
-    "f5.title": "URnetwork Free Tier",
-    "f5.sub": "30 GiB per day",
-    "f5.p1": "The official app is free to use, and you can pick your region.",
-    "f5.c1": "Most free hosted proxy nodes are datacenter IPs; locking to pure residential needs paid Pro.",
-    "f5.c2": "Free hosted proxies come with a grace period — keep an eye on the expiry.",
-    "f5.c3": "If the official app connects directly on your phone, don't bounce through a third-party relay — one less hop is more stable.",
-
-    "f6.title": "TheVibeHosting Anonymous Tier",
-    "f6.sub": "256 MB free container",
-    "f6.p1": "No signup — a single POST spins up a container with an HTTPS subdomain.",
-    "f6.c1": "No web console and no HTTP upload/deploy API; you must be able to reach a non-standard SSH port.",
-    "f6.c2": "Only practical if you have an SSH terminal locally; it's not workable from a browser alone.",
-    "f6.c3": "Idle containers go to sleep automatically.",
-
-    "f7.title": "NeoHeberg Free Machine",
-    "f7.sub": "IPv6-only container",
-    "f7.p1": "A small IPv6-only box in France.",
-    "f7.c1": "The site explicitly bans AI assistants or automated tools from operating the client area — violators get banned permanently.",
-    "f7.c2": "You must manage and renew it by hand; handing it to a script is a ban waiting to happen.",
-
-    "g1.title": "Why high-port direct connections often fail",
-    "g1.body": "Containers and home broadband usually only expose a handful of ports, and domestic networks aggressively block direct connections to non-standard high ports. What worked in testing: rather than fighting UDP or high-port direct connections, prefer an <strong>HTTPS / WebSocket reverse proxy on port 443 (fronted by a CDN)</strong> to improve reachability — the same service only really worked once it moved to the 443 proxy.",
-    "g1.take": "If you can go through a port-443 HTTPS/WebSocket proxy behind a CDN, don't wrestle with high-port direct connections.",
-
-    "g2.title": "What does a Cloudflare optimized entry actually change?",
-    "g2.body": "Many people think picking an optimized domain in \"Hong Kong / Singapore / Japan\" makes the exit Asian. In fact, <strong>the optimized domain only changes the Cloudflare edge node you connect to</strong>; the origin stays in its original country, so the final exit IP does not change. What it does do is cut jitter and boost download speed — on the same origin, switching to an optimized entry took jitter from 132 ms down to 22.8 ms and download from 3.87 Mbps up to 14.6 Mbps.",
-    "g2.take": "A preferred domain only optimizes your edge into Cloudflare — it never changes the origin's country.",
-
-    "g3.title": "Thinking about 0-RTT and multi-identity routing",
-    "g3.body": "Enabling <code>0-RTT Early Data</code> trims a round-trip from the handshake. Routing by different auth identities on the same listening port (e.g. direct line / WARP line / residential line) keeps maintenance costs lowest — clients don't need a separate server instance per line. One tested detail: when Early Data travels in the <code>Sec-WebSocket-Protocol</code> header, use <strong>unpadded base64url</strong> — a trailing <code>=</code> gets you a 400.",
-    "g3.take": "One entry port, several identities — far less upkeep than a pile of instances.",
-
-    "g4.title": "Datacenter IPs, WARP, and residential IPs: what's the difference?",
-    "g4.body": "A cloud host's native exit is often a datacenter IP, which carries high risk-control scores. Layering user-space Cloudflare WARP on top gives you a free exit swap and eases some risk checks, but it is still a shared exit. True residential IPs are cleaner, yet free sources swing wildly — working today, gone tomorrow.",
-    "g4.take": "Datacenter IPs trigger risk checks; WARP is free but shared; residential is clean but unstable.",
-
-    "g5.title": "Why free residential tunnels love to \"fake alive\"",
-    "g5.body": "When a volunteer node like VPNGate drops, some client processes <strong>neither exit nor log an error</strong> — process counts look healthy while every request times out. The fix: a real <code>generate_204</code> HTTPS probe as a heartbeat, swapping nodes automatically whenever it isn't 204. In the end we ran a script probing every 120 seconds that brought all 7 Japan/Korea residential lines back to usable.",
-    "g5.take": "A process count proves nothing — probe with a real generate_204 HTTPS request.",
-
-    "g6.title": "Don't pay extra just for hardware specs",
-    "g6.body": "Cross-border network experience is usually bottlenecked by <strong>route detours and edge-node quality</strong>, not server CPU or RAM. Prove one working link at the lowest possible cost first, then decide whether to scale up — a free 4 GiB instance already has more headroom than most people ever use.",
-    "g6.take": "Prove one link cheaply before paying to scale.",
-
-    "g7.title": "Account and security bottom lines",
-    "g7.body": "Never publish UUIDs, passwords, subscription links, real email addresses, or recovery codes. Before signing up for a new site, check whether it bans AI-operated use and whether it forces a card or phone number — so you don't waste effort. This site shares methods and conclusions only, with no private nodes or credentials attached.",
-    "g7.take": "UUIDs, passwords, subscription links, real emails, recovery codes: never public.",
-
-    "ai.badge": "44 cards · 6 groups · pure static",
-    "ai.title": "AI Agent Methodology & Skills Quick Reference",
-    "ai.desc": "Pure static, ad-free — browse anytime: Agent workflows, prompt structure, tool calling, and engineering post-mortems.",
-    "ai.open": "Open the quick reference →",
-    "ai.note": "About the http link: ryan2027.loc.cc doesn't have its HTTPS certificate issued yet (opening https:// shows a certificate error), so this card links straight to http:// so it opens cleanly right now. The page is pure static, ad-free, and script-free, and opens in a new tab.",
-
-    "empty.text": "No matching entries. Try another keyword, or ",
-    "empty.btn": "clear filters",
-
-    "foot.1": "A public-interest collection · as of 2026-12-28 · every note is based on real tests; where things change, the platforms' current official terms prevail",
-    "foot.2": "For experience-sharing only. No setup services, no private subscriptions.",
-
-    "doc.title": "The Public Toolkit · Real Tests, Real Caveats",
-    "doc.desc": "A public-interest toolkit: a tested directory of free cloud resources and hosting pitfalls, a beginner's guide to self-hosted network pitfalls, and a 44-card AI Agent quick reference. No courses, no ads, no private nodes."
-  };
-
-  var ZH_TITLE = "公益工具箱 · 实测避坑";
-  var ZH_DESC = document.getElementById('meta-desc').getAttribute('content');
-
-  var textEls = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
-  var htmlEls = Array.prototype.slice.call(document.querySelectorAll('[data-i18n-html]'));
-  var zhText = new Map();
-  var zhHtml = new Map();
-  textEls.forEach(function(el){ zhText.set(el, el.textContent); });
-  htmlEls.forEach(function(el){ zhHtml.set(el, el.innerHTML); });
-
-  var q = document.getElementById('q');
-  var zhPlaceholder = q.getAttribute('placeholder');
-  var metaDesc = document.getElementById('meta-desc');
-
-  var currentLang = 'zh';
-
-  function tplStatus(total, shown){
-    return currentLang === 'en'
-      ? shown + ' of ' + total + ' entries shown'
-      : '共收录 ' + total + ' 条 · 当前显示 ' + shown + ' 条';
-  }
-
-  function applyLang(lang){
-    currentLang = (lang === 'en') ? 'en' : 'zh';
-    var isEn = currentLang === 'en';
-    document.documentElement.setAttribute('lang', isEn ? 'en' : 'zh-CN');
-    document.title = isEn ? EN['doc.title'] : ZH_TITLE;
-    metaDesc.setAttribute('content', isEn ? EN['doc.desc'] : ZH_DESC);
-    q.setAttribute('placeholder', isEn ? EN['search.ph'] : zhPlaceholder);
-    q.setAttribute('aria-label', isEn ? 'Search entries' : '搜索条目');
-
-    textEls.forEach(function(el){
-      var key = el.getAttribute('data-i18n');
-      if(isEn && Object.prototype.hasOwnProperty.call(EN, key)){
-        el.textContent = EN[key];
-      } else {
-        el.textContent = zhText.get(el);
-      }
-    });
-    htmlEls.forEach(function(el){
-      var key = el.getAttribute('data-i18n-html');
-      if(isEn && Object.prototype.hasOwnProperty.call(EN, key)){
-        el.innerHTML = EN[key];
-      } else {
-        el.innerHTML = zhHtml.get(el);
-      }
-    });
-
-    Array.prototype.forEach.call(document.querySelectorAll('.lang-btn'), function(btn){
-      var on = btn.getAttribute('data-lang') === currentLang;
-      btn.classList.toggle('is-active', on);
-      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
-
-    applyFilters();
-  }
-
-  Array.prototype.forEach.call(document.querySelectorAll('.lang-btn'), function(btn){
-    btn.addEventListener('click', function(){
-      var lang = btn.getAttribute('data-lang');
-      if(lang === currentLang) return;
-      applyLang(lang);
-      try { localStorage.setItem('zzqx2027_lang', currentLang); } catch(e){}
-    });
-  });
-
-  /* ---------- Tabs + search ---------- */
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
-  var sections = Array.prototype.slice.call(document.querySelectorAll('.section'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card-item'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section.section'));
+  var q = document.getElementById('q');
+  var status = document.getElementById('statusbar');
   var empty = document.getElementById('empty');
-  var statusbar = document.getElementById('statusbar');
   var active = 'all';
-  var TOTAL = cards.length;
 
-  function applyFilters(){
-    var kw = q.value.trim().toLowerCase();
+  function apply(){
+    var kw = (q.value || '').trim().toLowerCase();
     var shown = 0;
-
-    sections.forEach(function(sec){
-      var cat = sec.getAttribute('data-cat');
-      var secAllowed = (active === 'all' || active === cat);
-      var secShown = 0;
-      Array.prototype.forEach.call(sec.querySelectorAll('.card-item'), function(card){
-        var matchKw = !kw || card.textContent.toLowerCase().indexOf(kw) !== -1;
-        var vis = secAllowed && matchKw;
-        card.classList.toggle('is-hidden', !vis);
-        if(vis){ secShown++; shown++; }
-      });
-      sec.classList.toggle('is-hidden', secShown === 0);
+    cards.forEach(function(c){
+      var okCat = active === 'all' || c.getAttribute('data-cat') === active;
+      var okKw = !kw || c.textContent.toLowerCase().indexOf(kw) !== -1;
+      var ok = okCat && okKw;
+      c.classList.toggle('is-hidden', !ok);
+      if (ok) shown++;
     });
-
+    sections.forEach(function(s){
+      var vis = s.querySelectorAll('.card-item:not(.is-hidden)').length;
+      s.classList.toggle('is-hidden', vis === 0);
+    });
+    status.textContent = '共收录 ' + cards.length + ' 条 · 当前显示 ' + shown + ' 条';
     empty.classList.toggle('is-hidden', shown !== 0);
-    statusbar.textContent = tplStatus(TOTAL, shown);
   }
 
-  tabs.forEach(function(tab){
-    tab.addEventListener('click', function(){
-      active = tab.getAttribute('data-filter');
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      active = t.getAttribute('data-filter');
       tabs.forEach(function(x){
-        var on = (x === tab);
+        var on = x === t;
         x.classList.toggle('is-active', on);
         x.setAttribute('aria-selected', on ? 'true' : 'false');
       });
-      applyFilters();
+      apply();
     });
   });
 
-  q.addEventListener('input', applyFilters);
-
-  document.getElementById('reset').addEventListener('click', function(){
-    q.value = '';
-    active = 'all';
-    tabs.forEach(function(x){
-      var on = x.getAttribute('data-filter') === 'all';
-      x.classList.toggle('is-active', on);
-      x.setAttribute('aria-selected', on ? 'true' : 'false');
-    });
-    applyFilters();
-  });
-
+  q.addEventListener('input', apply);
   document.addEventListener('keydown', function(e){
-    if(e.key === '/' && document.activeElement !== q && !/^(INPUT|TEXTAREA)$/.test((document.activeElement.tagName || ''))){
-      e.preventDefault();
-      q.focus();
-    } else if(e.key === 'Escape' && document.activeElement === q){
-      if(q.value){ q.value = ''; applyFilters(); } else { q.blur(); }
+    if (e.key === '/' && document.activeElement !== q && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) {
+      e.preventDefault(); q.focus();
     }
+    if (e.key === 'Escape' && document.activeElement === q) { q.value = ''; apply(); q.blur(); }
   });
-
-  /* ---------- Boot ---------- */
-  var saved = null;
-  try { saved = localStorage.getItem('zzqx2027_lang'); } catch(e){}
-  applyLang(saved === 'en' ? 'en' : 'zh');
 })();
 </script>
+
 </body>
 </html>
