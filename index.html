@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#3454d1">
-<meta name="description" content="免费资源资讯：已实测免卡可用的免费云沙盒、云电脑、免费模型 API 与托管，避坑榜与公开优质情报源。截至 2026-12-30。">
+<meta name="description" content="免费资源资讯：已实测免卡可用的免费云沙盒、云电脑、免费模型 API 与托管，避坑榜与公开优质情报源。截至 4026-12-30。">
 <title>免费资源资讯 · 实测避坑</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233454d1'/%3E%3Cpath d='M18 33l10 10 18-22' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -121,7 +121,7 @@ footer a:hover{border-bottom-color:currentColor}
       <span class="pill">12 条避坑</span>
       <span class="pill">2 个情报源</span>
       <span class="pill">11 个开源工具</span>
-      <span>最后更新：2026-12-31 20:18 CST</span>
+      <span>最后更新：2027-01-02 07:42 CST</span>
     </p>
   </div>
 </header>
@@ -145,7 +145,7 @@ footer a:hover{border-bottom-color:currentColor}
   </div>
 </nav>
 
-<div class="statusbar" id="statusbar">共收录 59 条 · 当前显示 59 条</div>
+<div class="statusbar" id="statusbar">共收录 66 条 · 当前显示 66 条</div>
 
 <main>
 
@@ -859,9 +859,42 @@ footer a:hover{border-bottom-color:currentColor}
           </div>
         </article>
 
+        <article class="card-item" data-cat="intel">
+          <div class="card-head">
+            <div>
+              <h3>skills-news-radar · 公开只读技能资讯 API</h3>
+              <p class="sub">11 源 · 197 条 · 按 01–10 技能分类 · 零遥测 CORS 直读</p>
+            </div>
+            <span class="tag ok">在线</span>
+          </div>
+          <p class="spec">由 <code>scout.beacon.host</code> 对外提供的免费只读 JSON API，每小时 30 分自动聚合公开源（含 <code>free-llm-intel</code> 等），返回带技能标签的资讯列表与源清单，适合减轻重复抓取负担。</p>
+          <div class="meta"><span><strong>接口</strong> /api/latest?limit=200 · /api/sources · /api/health</span><span><strong>核验</strong> 2027-01-02 HTTP 200</span></div>
+          <div class="card-foot">
+            <span class="host">scout.beacon.host</span>
+            <a class="link" href="https://scout.beacon.host/" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="intel">
+          <div class="card-head">
+            <div>
+              <h3>source-radar · 公开源状态与变更 API</h3>
+              <p class="sub">7 源快照 · 329 次采样 · 56 条变更记录</p>
+            </div>
+            <span class="tag ok">在线</span>
+          </div>
+          <p class="spec">配套提供公开只读 <code>/api/status</code>，定时追踪 7 个公开信息源的可用性与内容变更，无第三方遥测、免鉴权直读，适合做巡查状态交叉核验。</p>
+          <div class="meta"><span><strong>接口</strong> source-radar.worker.beacon.host/api/status</span><span><strong>核验</strong> 2027-01-02 HTTP 200</span></div>
+          <div class="card-foot">
+            <span class="host">source-radar.worker.beacon.host</span>
+            <a class="link" href="https://source-radar.worker.beacon.host/api/status" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+
       </div>
 
-      <p class="note">说明：以上信息核验于 2026-12-31 20:18 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
+      <p class="note">说明：以上信息核验于 2027-01-02 07:42 CST，仅整理公开免费资源资讯；各平台政策与额度可能随时变动，请以官网当前条款为准。</p>
     </div>
   </section>
 
@@ -1040,6 +1073,82 @@ footer a:hover{border-bottom-color:currentColor}
           </div>
         </article>
 
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>blood-browser</h3>
+              <p class="sub">面向 AI Agent 的轻量浏览器引擎 · JavaScript · MIT · ★6,111</p>
+            </div>
+            <span class="tag ok">MIT</span>
+          </div>
+          <p class="spec"><code>context-dot-dev/blood-browser</code>（MIT，2027-01-01 GitHub API 实核 ★6,111），主打低内存、高可控的网页抓取与交互，适合与 Lightpanda / Obscura / Kitesurf 互补使用。</p>
+          <div class="card-foot">
+            <span class="host">github.com/context-dot-dev/blood-browser</span>
+            <a class="link" href="https://github.com/context-dot-dev/blood-browser" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>bloodshot</h3>
+              <p class="sub">高速截图与视觉素材工具 · C · MIT · ★8,772</p>
+            </div>
+            <span class="tag ok">MIT</span>
+          </div>
+          <p class="spec"><code>anomalyco/bloodshot</code>（MIT，2027-01-01 GitHub API 实核 ★8,772），纯 C 编写，体积小、响应快，适合内容生产与自动化视觉验收场景。</p>
+          <div class="card-foot">
+            <span class="host">github.com/anomalyco/bloodshot</span>
+            <a class="link" href="https://github.com/anomalyco/bloodshot" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>alma</h3>
+              <p class="sub">多端 Agent Harness 参考框架 · Go · MIT · ★8,534</p>
+            </div>
+            <span class="tag ok">MIT</span>
+          </div>
+          <p class="spec"><code>yetone/alma</code>（MIT，2027-01-01 GitHub API 实核 ★8,534），Go 语言实现的多端 Agent 调度与问题处理框架，适合参考任务拆解与跨端状态同步。</p>
+          <div class="card-foot">
+            <span class="host">github.com/yetone/alma</span>
+            <a class="link" href="https://github.com/yetone/alma" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>wet-pixels</h3>
+              <p class="sub">像素画与动态光照 AI Agent Skill · Python · MIT · ★4,715</p>
+            </div>
+            <span class="tag ok">MIT</span>
+          </div>
+          <p class="spec"><code>DeadInternetStudios/wet-pixels</code>（MIT，2027-01-01 GitHub API 实核 ★4,715），面向 Agent 的像素艺术生成与动态光照技能包，开箱可复用。</p>
+          <div class="card-foot">
+            <span class="host">github.com/DeadInternetStudios/wet-pixels</span>
+            <a class="link" href="https://github.com/DeadInternetStudios/wet-pixels" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+        <article class="card-item" data-cat="tools">
+          <div class="card-head">
+            <div>
+              <h3>gflow4ai</h3>
+              <p class="sub">Google Flow MCP / REST 封装 · TypeScript · MIT · ★2,166</p>
+            </div>
+            <span class="tag ok">MIT</span>
+          </div>
+          <p class="spec"><code>andrew-babo/gflow4ai</code>（MIT，2027-01-01 GitHub API 实核 ★2,166），提供 MCP 与 REST 接口封装，便于接入自动化工作流与视频/图像生成流程。</p>
+          <div class="card-foot">
+            <span class="host">github.com/andrew-babo/gflow4ai</span>
+            <a class="link" href="https://github.com/andrew-babo/gflow4ai" target="_blank" rel="noopener">查看 →</a>
+          </div>
+        </article>
+
+
       </div>
     </div>
   </section>
@@ -1050,7 +1159,7 @@ footer a:hover{border-bottom-color:currentColor}
 
 <footer>
   <div class="wrap">
-    <p>免费资源资讯 · 实测避坑 — 最后更新：2026-12-31 20:18 CST</p>
+    <p>免费资源资讯 · 实测避坑 — 最后更新：2027-01-02 07:42 CST</p>
     <p>只收录公开免费资源资讯，不卖课、不接广、不放任何私密信息。姊妹站：<a href="http://ryan2027.loc.cc/" target="_blank" rel="noopener">AI Agent 速查页</a></p>
   </div>
 </footer>
